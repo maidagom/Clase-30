@@ -1,16 +1,40 @@
-# React + Vite
+# Aplicación de Personajes (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Esta es una aplicación interactiva construida con React y Vite que permite buscar, gestionar y visualizar una lista de personajes.
 
-Currently, two official plugins are available:
+## 🚀 Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Búsqueda de Personajes**: Permite buscar personajes por nombre y añadirlos a una lista personalizada.
+- **Gestión de Estado**: Utiliza `useState` y `useEffect` para manejar la lista de personajes y efectos secundarios (como cambiar el título del documento).
+- **Navegación**: Implementa `react-router-dom` para navegar entre la página principal, el blog y el formulario de contacto.
+- **Persistencia**: Los datos se guardan y recuperan del almacenamiento local (`localStorage`).
+- **UI Interactiva**: Usa `SweetAlert2` para notificaciones visuales atractivas.
+- **Diseño Responsivo**: Organiza los personajes en una cuadrícula dinámica.
 
-## React Compiler
+## 🛠️ Tecnologías Utilizadas
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- **React**: Biblioteca principal para la interfaz de usuario.
+- **Vite**: Herramienta de construcción rápida para el desarrollo frontend.
+- **React Router Dom**: Para el manejo de rutas.
+- **SweetAlert2**: Para alertas y mensajes de confirmación.
+- **CSS3**: Estilos personalizados, incluyendo animaciones y diseño de tarjetas.
 
-## Expanding the ESLint configuration
+## 📁 Estructura del Proyecto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/_App.jsx`: Componente principal que gestiona la lógica de búsqueda y visualización.
+- `src/componentes/`: Contiene componentes reutilizables como `Tarjeta` y `Menu`.
+- `src/páginas/`: Páginas de la aplicación (`blog.jsx`, `Contacto.jsx`).
+- `src/utils/`: Funciones de utilidad para almacenamiento y llamadas a API.
+- `src/data/`: Datos estáticos de personajes en formato JSON y JS.
+
+## ⚙️ Instalación y Ejecución
+
+1. Clona el repositorio.
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+3. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
